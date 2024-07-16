@@ -1,13 +1,3 @@
----
-title: Git Tutorial
-description: Guide on how to use Git
-published: true
-date: 2024-06-23T11:45:17.918Z
-tags: 
-editor: markdown
-dateCreated: 2024-06-19T20:32:18.956Z
----
-
 # Starters
 To begin, ensure that you have the following requirements.
 1. A Git related application (e.g. [**Git Bash**](https://git-scm.com/downloads)).
@@ -21,7 +11,6 @@ To begin, ensure that you have the following requirements.
 
 > Ignore the brackets, just paste the URL after clone. This applies to all use of brackets near git commands in this guide.
 {.is-info}
-
 
 # Create a work branch
 1. Open a Git Bash window in the M&L Engine directory by accessing it in File Explorer, right clicking, and clicking "**Open Git Bash here**".

@@ -1,13 +1,3 @@
----
-title: Translations
-description: How localisation is handled in the M&L Engine
-published: true
-date: 2024-06-15T15:28:14.661Z
-tags: 
-editor: markdown
-dateCreated: 2024-06-15T15:28:14.661Z
----
-
 # String Translation Table
 Localisation is handled through string tables. At the time of writing, the current languages that are supported are:
 
